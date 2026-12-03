@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Voice Coach</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-state="idle">
+  <main>
+    <h1>AI Voice Coach</h1>
+    <p class="hint">Click Start, allow the microphone, and talk. Interrupt any time. Use Chrome and headphones.</p>
+
+    <div class="controls">
+      <button id="start" type="button">Start</button>
+      <span id="status" aria-live="polite">Idle</span>
+    </div>
+
+    <div id="log" aria-live="polite"></div>
+    <div id="live"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

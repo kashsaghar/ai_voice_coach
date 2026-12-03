@@ -1,0 +1,13 @@
+{
+  "name": "ai-voice-coach",
+  "version": "1.0.0",
+  "description": "Talk to an AI coach in the browser. It answers out loud and stops when you interrupt.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node --env-file=.env server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
